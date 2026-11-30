@@ -10,6 +10,9 @@
 ### 政治理论与时政热点
 - [政治理论与时政热点专项题库：第 046—100 题](question-bank/cnpc-political-theory-current-affairs-046-100.md)
 
+### 政治历史与重大纪念活动
+- [政治历史、纪念活动与纪律法规专项题库：第 101—150 题](question-bank/cnpc-political-history-commemorations-discipline-101-150.md)
+
 ### 化工工艺岗位专项
 - [工艺工程岗位专项题库：第 016—045 题](question-bank/cnpc-process-engineering-practice-016-045.md)
 
@@ -25,6 +28,7 @@ NC_JOB/
 │   ├── cnpc-related-practice-001-015.md
 │   ├── cnpc-past-paper-examples-2021-2025.md
 │   ├── cnpc-political-theory-current-affairs-046-100.md
+│   ├── cnpc-political-history-commemorations-discipline-101-150.md
 │   └── cnpc-process-engineering-practice-016-045.md
 └── study-notes/
     └── cnpc-energy-culture-reference.md
