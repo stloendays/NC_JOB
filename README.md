@@ -17,14 +17,33 @@
 - [工艺工程岗位专项题库：第 016—045 题](question-bank/cnpc-process-engineering-practice-016-045.md)
 
 ### 企业文化与能源政策
+- [截图转录专项题：第 9—12 题](question-bank/cnpc-enterprise-culture-009-012.md)
 - [能源法、中国石油企业文化、跨部门协作与载人航天](study-notes/cnpc-energy-culture-reference.md)
 - [企业文化与能源政策巩固练习：第 001—015 题](question-bank/cnpc-related-practice-001-015.md)
+
+## 命令行刷题（Interactive quiz）
+
+使用 Node.js 22 或更新的 LTS 版本；无需安装第三方依赖。自编题库共 150 题，其中 147 道选择题可自动判分，3 道简答题仍在 Markdown 中复习。截图转录题及历年回忆题保持独立，不混入自编题编号。
+
+```bash
+node tools/quiz.js --count 20
+node tools/quiz.js --topic process --count 10
+node tools/quiz.js --topic politics --count 15
+node tools/quiz.js --review
+node tools/quiz.js --check
+node --test tests/quiz.test.js
+```
+
+支持单选与多选（例如 `ACD`），逐题显示答案、解析和原始文件，退出请输入 `q`。错题保存在本地 `.nc-job-progress.json`，答对后自动移除。该文件已加入 `.gitignore`。检查命令校验编号、选项及答案的结构一致性；它不核验时政、法律或历史事实的正确性。
 
 ## 目录结构
 
 NC_JOB/
 ├── README.md
+├── tools/quiz.js
+├── tests/quiz.test.js
 ├── question-bank/
+│   ├── cnpc-enterprise-culture-009-012.md
 │   ├── cnpc-related-practice-001-015.md
 │   ├── cnpc-past-paper-examples-2021-2025.md
 │   ├── cnpc-political-theory-current-affairs-046-100.md
