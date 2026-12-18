@@ -25,11 +25,13 @@
 | A | 中石化上海工程（SSEC） | 上海，石化工艺及系统设计；流程模拟、衡算、化工设计比单列软件名称更有说服力。 | **往期校招样本**：石化工艺及系统设计有硕士岗；不要把旧页面外显的“2027”标签当下一期资格。具体方向的硕士/博士档和英语复核。 | [企业官网](https://ssec.sinopec.com/ssec/) · [往期企业职位（四川大学）](https://jy.scu.edu.cn/index/index/employjobdetail.html?data=MDAwMDAwMDAwMJG6n3_Ed6imi4qQtLh4ntyK0dS2sobddricp9CWi5qikaeWacSdqLqGfaK2w4iil5C4zNbGiL-E) |
 | A | 中海油惠州石化（中国海油炼化） | 惠州，优先**生产技术储备（工艺类）**，不要和生产运行岗混为一谈；适合现场优化、质量与装置趋势分析。 | **2027 届校招样本**：工艺类硕士及以上、化工/材料/化学等；研究生六级水平；当批海外学历需确认认证及回国初次就业条件。该批 2026 年 11 月笔试已过。 | [企业发布简章（中国石油大学北京）](https://career.cup.edu.cn/campus/view/id/460704) · [中国海油网申](https://cnooc.zhaopin.com/) |
 | A | 中化蓝天（中国中化） | 含氟材料制造、基地工艺优化、技改与放大；有化学硕士可关注的技术路线。 | **2027 秋招职位快照**：一则岗位公开索引列化学/化工/材料等，要求接受制造一线实践，硕士前期倒班 6 个月。仅是该岗位条件，不推广到所有岗位；当前开放、具体基地待核。 | [中国中化该职位页](https://wecruit.hotjob.cn/SU610b91ee0dcad4106ff11c21/pb/posDetail.html?postId=6aa352595e0f494d82a874dc&postType=campus) |
+| A | 浙江省化工研究院（中化蓝天），杭州 | 研发工程师（精馏研究方向）：分离工艺开发、精馏实验与技术报告。作品可以用一个精馏模拟案例，讲清物性、回流比敏感性和实验验证计划。 | **2027 届秋招样本**：硕士及以上，化学工程、化学工艺等相关专业或课题方向；要求实验和英文文献、专利阅读能力，偏好分离、过程模拟或放大经验。化学硕士可用相关课题询问资格，不等于默认接受；现时开放与班次未核。 | [岗位原文](https://wecruit.hotjob.cn/SU610b91ee0dcad4106ff11c21/pb/posDetail.html?postId=6aa3525342efacd5904b9a4f&postType=campus) · [企业简章（吉林大学）](https://jdjywpt.jlu.edu.cn/portal/jyzp/recruit/details?id=198957d624c54b4580660094c9b96857) |
+| A | 中化蓝天氟材料，绍兴上虞 | 工艺技术（高分子）：异常排查、工艺标准、统计趋势与参数优化。可用虚构数据演示批次与质检对齐、异常筛查及复核。 | **2027 届秋招样本**：硕士档专业明列化学；硕士培养期为 **9 个月四班三倒**，不是上方集团岗位的 6 个月。定岗后是否常日班、分析与现场工作的占比、当期是否仍招均待核。集团同批星火计划中试放大岗为博士，别混投。 | [岗位原文](https://wecruit.hotjob.cn/SU610b91ee0dcad4106ff11c21/pb/posDetail.html?postId=6aa352615e0f494d82a874f5&postType=campus) · [企业简章（华中科技大学）](https://job.hust.edu.cn/zpinfo1/2407370.htm) · [基地数据与工艺优化案例](https://haohua.sinochem.com/haohua/xwzx/gsxw/2026/12/I1580990525689823232.html) |
 | A | 华虹宏力/华虹半导体无锡 | 上海/无锡工艺工程师，无锡先进模组；优先薄膜/制程和过程能力，材料表征和 SPC 可迁移。 | **2027 届企业简章**：这两个工艺方向接受物理、材料、化学、化工等硕士；良率和工艺整合另有专业名单，不能默认同样接受。 | [企业发布简章（吉林大学）](https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=07fe0318bb604bf0bee6008000eedafd) · [年报控制关系](https://static.cninfo.com.cn/finalpage/2026-03-27/1225039291.PDF#page=97) |
 | B | 东华工程科技（中国化学工程） | 合肥，工艺管道设计与工程咨询。若偏好工艺包或模拟，面试确认工艺与配管的工作占比。 | **2027 届校招样本**：当期面向 2026–27 届，六级公告原文 425 分以上或等同外语，工艺管道设计校园页标本科起；具体专业与附件命名按岗位。 | [企业发布简章（四川大学）](https://jy.scu.edu.cn/index/index/employdetail.html?data=MDAwMDAwMDAwMJG6n3_Ed6imi4qQtLh5eZqKk7auyGHRp7ugzc-GnZ2skMx9ZMN4gtKLipCwxKF0lZC5sq-0gqJv) · [网申](https://chinaecec.zhiye.com/) |
 | B | 中化泉州石化（中化能源） | 泉州惠安，技术储备“新苗计划”优先；区分技术储备、生产操作和研究岗位。 | **2027 届校招列表索引**：技术储备硕士及以上。动态页面未复核具体现时名额、专业、轮岗和截止日。 | [企业岗位列表](https://sinochem.hotjob.cn/SU611a641a0dcad4106f04950e/mc/position/campus?orgCode=0%2F4%2F14) |
 
-以上两表共 **14 个不同目标单元/单位**（华陆按实习、正式两条展示，但只计一家；华虹集团/华力与华虹宏力/无锡按不同目标单元展示，实投按法人去重）。
+以上两表共 **16 个不同目标单元/单位**（华陆按实习、正式两条展示，但只计一家；华虹集团/华力与华虹宏力/无锡按不同目标单元展示，实投按法人去重）。
 
 ## 3. 项目作品怎么准备
 
