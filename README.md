@@ -2,6 +2,10 @@
 
 国企 / 央企求职与招聘备考资料库。
 
+## 央国企技术岗与暑期项目
+
+- [高端央国企技术岗与暑期项目雷达](recruiting/soe-technical-targets.md)：按暑期项目、正式校招和业务观察区分 14 个目标单元；列出岗位、专业学历、英语、届别和实习档期等已知条件，并给出工程项目准备清单。
+
 ## 中国石油（CNPC）招聘备考
 
 ### 历年笔试回忆题
@@ -40,6 +44,7 @@ node --test tests/quiz.test.js
 
 NC_JOB/
 ├── README.md
+├── recruiting/soe-technical-targets.md
 ├── tools/quiz.js
 ├── tests/quiz.test.js
 ├── question-bank/
